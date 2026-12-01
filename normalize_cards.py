@@ -522,7 +522,7 @@ cols = ["name", "set_name", "card_number", "rarity", "product_line",
         "regulation_mark", "standard_legal",
         "image_file", "owned", "source_url"]
 with open(ROOT / "cards.csv", "w", newline="", encoding="utf-8") as f:
-    w = csv.DictWriter(f, fieldnames=cols)
+    w = csv.DictWriter(f, fieldnames=cols, lineterminator="\n")
     w.writeheader()
     w.writerows(records)
 
@@ -540,7 +540,7 @@ for pid, url, code in bling_ids:
 bling.sort(key=lambda r: (r["set_name"], r["name"], r["card_number"]))
 bling_cols = ["name", "code"] + [c for c in cols[1:] if c != "owned"]
 with open(ROOT / "bling.csv", "w", newline="", encoding="utf-8") as f:
-    w = csv.DictWriter(f, fieldnames=bling_cols)
+    w = csv.DictWriter(f, fieldnames=bling_cols, lineterminator="\n")
     w.writeheader()
     w.writerows(bling)
 print(f"bling={len(bling)}")

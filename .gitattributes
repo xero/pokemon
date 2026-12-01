@@ -1,0 +1,3 @@
+# The global attributes check CSVs out with CRLF. normalize_cards.py writes
+# them with LF, so the checkout matches what it writes.
+*.csv text eol=lf

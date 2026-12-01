@@ -16,8 +16,8 @@
 > [Deck List](#deck-list)
 >
 > **Pokémon:** [Honedge](#honedge) · [Doublade](#doublade) · [Aegislash](#aegislash) · [Beldum](#beldum) · [Metang](#metang) · [Genesect ex](#genesect-ex) · [Fezandipiti ex](#fezandipiti-ex)
-> **Supporters:** [Dawn](#dawn) · [Lana's Aid](#lanas-aid) · [Boss's Orders](#bosss-orders) · [Team Rocket's Petrel](#team-rockets-petrel) · [Hilda](#hilda)
-> **Items:** [Buddy-Buddy Poffin](#buddy-buddy-poffin) · [Poke Pad](#poke-pad) · [Night Stretcher](#night-stretcher) · [Energy Recycler](#energy-recycler) · [Switch](#switch) · [Max Rod](#max-rod)
+> **Supporters:** [Dawn](#dawn) · [Lana's Aid](#lanas-aid) · [Boss's Orders](#bosss-orders) · [Team Rocket's Petrel](#team-rockets-petrel)
+> **Items:** [Buddy-Buddy Poffin](#buddy-buddy-poffin) · [Poke Pad](#poke-pad) · [Night Stretcher](#night-stretcher) · [Energy Search](#energy-search) · [Switch](#switch) · [Max Rod](#max-rod)
 > **Tool & Stadium:** [Brave Bangle](#brave-bangle) · [Lucky Helmet](#lucky-helmet) · [Battle Cage](#battle-cage) · [Full Metal Lab](#full-metal-lab)
 > **Energy:** [Basic Metal Energy](#basic-metal-energy)
 >
@@ -54,17 +54,16 @@
 | 3 | Dawn | Supporter | Phantasmal Flames | 087 | I |
 | 2 | Lana's Aid | Supporter | Twilight Masquerade | 155 | H |
 | 2 | Boss's Orders | Supporter | Mega Evolution | 114 | I |
-| 1 | Team Rocket's Petrel | Supporter | Destined Rivals | 176 | I |
-| 1 | Hilda | Supporter | White Flare | 084 | I |
-| 3 | Buddy-Buddy Poffin | Item | Temporal Forces | 144 | H |
+| 2 | Team Rocket's Petrel | Supporter | Destined Rivals | 176 | I |
+| 4 | Buddy-Buddy Poffin | Item | Temporal Forces | 144 | H |
 | 2 | Poke Pad | Item | Perfect Order | 081 | J |
 | 2 | Night Stretcher | Item | Shrouded Fable | 061 | H |
-| 1 | Energy Recycler | Item | Destined Rivals | 164 | I |
+| 2 | Energy Search | Item | Perfect Order | 072 | J |
 | 2 | Switch | Item | Mega Evolution | 130 | I |
 | 1 | Max Rod | Item, ACE SPEC | Prismatic Evolutions | 116 | H |
 | 2 | Brave Bangle | Tool | White Flare | 080 | I |
-| 2 | Lucky Helmet | Tool | Twilight Masquerade | 158 | H |
-| 2 | Battle Cage | Stadium | Phantasmal Flames | 085 | I |
+| 1 | Lucky Helmet | Tool | Twilight Masquerade | 158 | H |
+| 1 | Battle Cage | Stadium | Phantasmal Flames | 085 | I |
 | 2 | Full Metal Lab | Stadium | Temporal Forces | 148 | H |
 
 **Energy (11)**
@@ -75,11 +74,11 @@
 
 **21 + 28 + 11 = 60.** ✓ Ten Basics, nine Supporters, twelve swords, one ACE SPEC, no Special Energy, and nothing over four copies.
 
-**Ten Basics is a 26% mulligan.** The opening seven holds a Honedge 40% of the time, and going first, a Honedge, Poffin, or Poke Pad shows up by the end of your first turn 75% of the time. It holds 1.4 swords on average, and 1.2 sit in the Prizes; three or more swords are prized in 9% of games. **Genesect ex or a Dawn is in your first nine cards 57% of the time.** Brock's Scouting had that at 64% and left for the second Switch, so it is still the deck's soft spot; see [Test and Tune](#test-and-tune). About one opening hand in five (22%) holds no Energy, and *Metal Maker* is the answer to that one.
+**Ten Basics is a 26% mulligan.** The opening seven holds a Honedge 40% of the time, and going first, a Honedge, Poffin, or Poke Pad shows up by the end of your first turn 79% of the time. **Going first, about one game in six ends the first turn with one Basic in play and nothing to bench a second**, which their first attack can end; the fourth Poffin is there for that. It holds 1.4 swords on average, and 1.2 sit in the Prizes; three or more swords are prized in 9% of games. **Genesect ex or a Dawn is in your first nine cards 57% of the time.** Brock's Scouting had that at 64% and left for the second Switch, so it is still the deck's soft spot; see [Test and Tune](#test-and-tune). About one opening hand in six (16%) holds neither Energy nor Energy Search, and *Metal Maker* is the answer to that one.
 
 ### Bling Deck
 
-This is the most baller version of the deck, identical card-for-card to the original, but featuring illustration rares, full arts, and gold secret rares. Valued at about $680 at TCGplayer market on October 27, 2026. [Check the current market price.](https://my.limitlesstcg.com/builder?i=10132POR570132MEP670232POR980432POR580432POR560332CRI590332SVP900133BLK1610133BLK1690132SFA920233PFL1180133PFL1290133TWM2070133TWM2190133PAL2480133ASC2560133DRI2260133WHT1710333TWM2230233POR1130133MEG1730133SSP2510133FLI1430133MEW2060133SUM1600133PRE1160233PBL1040232AOR770233PFL1160233TEF1480b32SFA99)
+This is the most baller version of the deck, identical card-for-card to the original, but featuring illustration rares, full arts, and gold secret rares. Valued at about $590 at TCGplayer market on December 1, 2026. [Check the current market price.](https://my.limitlesstcg.com/builder?i=10132POR570132MEP670232POR980432POR580432POR560332CRI590332SVP900133BLK1610133BLK1690132SFA920233PFL1180133PFL1290133TWM2070133TWM2190133PAL2480133ASC2560233DRI2260433TWM2230233POR1130133MEG1730133SSP2510232POR720133MEW2060133SUM1600133PRE1160233PBL1040132AOR770133PFL1160233TEF1480b32SFA99)
 
 | Copies | Card | Set | Number |
 | --- | --- | --- | --- |
@@ -99,19 +98,18 @@ This is the most baller version of the deck, identical card-for-card to the orig
 | 1 | Lana's Aid | TWM | 219 |
 | 1 | Boss's Orders | PAL | 248 |
 | 1 | Boss's Orders | ASC | 256 |
-| 1 | Team Rocket's Petrel | DRI | 226 |
-| 1 | Hilda | WHT | 171 |
-| 3 | Buddy-Buddy Poffin | TWM | 223 |
+| 2 | Team Rocket's Petrel | DRI | 226 |
+| 4 | Buddy-Buddy Poffin | TWM | 223 |
 | 2 | Poke Pad | POR | 113 |
 | 1 | Night Stretcher | MEG | 173 |
 | 1 | Night Stretcher | SSP | 251 |
-| 1 | Energy Recycler | FLI | 143 |
+| 2 | Energy Search | POR | 072 |
 | 1 | Switch | MEW | 206 |
 | 1 | Switch | SUM | 160 |
 | 1 | Max Rod | PRE | 116 |
 | 2 | Brave Bangle | PBL | 104 |
-| 2 | Lucky Helmet | AOR | 077 |
-| 2 | Battle Cage | PFL | 116 |
+| 1 | Lucky Helmet | AOR | 077 |
+| 1 | Battle Cage | PFL | 116 |
 | 2 | Full Metal Lab | TEF | 148 |
 | 11 | Basic Metal Energy | SFA | 099 |
 
@@ -171,7 +169,7 @@ Poffin and Poke Pad find it, and Dawn takes it as the Basic. Under their Risky R
 
 ***Metallic Signal*: once during your turn, search your deck for up to 2 Evolution Metal Pokémon and put them into your hand.** Doublade and Aegislash are both Evolution Metal Pokémon, so Signal is +120 damage every turn, from the Bench, for no card. It finds Metang too.
 
-**Two copies, one in play.** It and Fezandipiti ex are the two Pokémon in the deck worth two Prizes, and every Boss's Orders they run is aimed at one of them. The second stays off the board until the first is gone.
+**Two copies, one in play.** It and Fezandipiti ex are the two Pokémon in the deck worth two Prizes, and every Boss's Orders they run is aimed at one of them. The second stays off the board until the first is gone, and it is the one you play when the first is in the Prizes.
 
 **Signal searches the deck, never the hand or the discard.** Once the deck runs out of Doublade and Aegislash, Signal finds nothing, and from there the discard is the second hand; Lana's Aid, Night Stretcher, and Max Rod read it. *Protect Charge* does 150 for [M][M][C] and takes 30 less next turn, which is an emergency swing and nothing more.
 
@@ -223,15 +221,9 @@ Every Doublade that dies puts two swords in the discard. Lana's brings three bac
 
 ### Team Rocket's Petrel
 
-**It searches the deck for a Trainer card.** One copy.
+**It searches the deck for a Trainer card.** Two copies.
 
-It is the Stadium toolbox, finding Battle Cage against counters or Full Metal Lab against damage, and a second way to find Max Rod, Energy Recycler, a Switch, or a Lucky Helmet. Supporters it finds, like Boss's Orders, wait for next turn. It can't find Energy.
-
-### Hilda
-
-**It searches the deck for an Evolution Pokémon and an Energy card.** One copy.
-
-It is the one Supporter that finds a sword and the Energy for it in one card. Early it takes Metang and a Metal, or a Doublade and a Metal for a fresh swing, and it is the turn-one play going second when Dawn isn't there. After Judge it takes Aegislash and the Metal that starts paying for *Metal Slash*.
+It wins the Stadium war, finding Battle Cage against counters or Full Metal Lab against damage, and it finds Energy Search in an Energy crisis. It is also a second way to find Max Rod, a Poffin, a Switch, or the Lucky Helmet. Supporters it finds, like Boss's Orders, wait for next turn. It can't take an Energy, so it takes the Energy Search that does.
 
 ---
 
@@ -239,9 +231,9 @@ It is the one Supporter that finds a sword and the Energy for it in one card. Ea
 
 ### Buddy-Buddy Poffin
 
-**Two Basic Pokémon with 70 HP or less, straight to the Bench.** Three copies. Honedge and Beldum qualify; Genesect ex and Fezandipiti ex don't.
+**Two Basic Pokémon with 70 HP or less, straight to the Bench.** Four copies. Honedge and Beldum qualify; Genesect ex and Fezandipiti ex don't.
 
-It is a turn-one card. Late in the game it benches swords out of the deck instead of putting them in your hand, which is why there is no fourth copy.
+**Going first, it is the fix for a lone Basic.** No Supporter is legal on that turn, so a hand with one Basic and no Poffin or Poke Pad leaves one Pokémon for their first attack, and the game ends there. The fourth copy takes that from one game in five to one in six. Late in the game it benches swords out of the deck instead of putting them in your hand, so it is a turn-one card.
 
 ### Poke Pad
 
@@ -255,11 +247,11 @@ It finds any sword, a Beldum, or a Metang, never Genesect ex. On turn one it tak
 
 It is the cheap way back for a Genesect ex, which Lana's can't touch. Otherwise it is one exact sword for lethal, or the Metal that pays for *Metal Slash*.
 
-### Energy Recycler
+### Energy Search
 
-**It shuffles up to five Basic Energy from the discard into the deck.** One copy.
+**It searches the deck for a Basic Energy card and puts it into your hand, then shuffles.** Two copies, Perfect Order 072.
 
-*Metal Maker* only looks at the deck. Every Knock Out buries two Metal, and by the third one the deck's Metal is thin enough that Metang misses. Recycler puts five back where it looks, so it goes down before the Makers run, not after.
+**It is the answer to an Energy crisis.** A fresh Doublade needs two Energy and each *Metal Maker* look hits about 57% of the time, so some turns both Makers miss. Some turns a Boss's Orders drags up a Pokémon with no Switch in hand, and its retreat eats the Energy meant for the swords. Energy Search is the Metal either turn is missing, and Petrel finds it. Run the Makers first and search for what they missed; its shuffle also puts back the cards they sent to the bottom.
 
 ### Switch
 
@@ -291,13 +283,13 @@ It goes to the discard with the Doublade wearing it, so attach it the turn the 3
 
 ### Lucky Helmet
 
-**If the Pokémon wearing it is in the Active Spot and is damaged by an attack from their Pokémon, draw 2 cards, even if it is Knocked Out.** Two copies, Twilight Masquerade 158.
+**If the Pokémon wearing it is in the Active Spot and is damaged by an attack from their Pokémon, draw 2 cards, even if it is Knocked Out.** One copy, Twilight Masquerade 158.
 
 The Active Doublade gets hit every turn, so this is two cards a turn for no card and no Supporter. Attach it to the backup Honedge the turn *Metal Maker* loads it. Tools stay on through evolution, and it fires whether that Honedge dies in front as a Doublade or gets Bossed up early. Counters aren't attack damage, so *Chaotic Pain* and *Cursed Blast* don't trigger it. Jamming Tower switches it off, the same as the Bangle.
 
 ### Battle Cage
 
-**It prevents damage counters from being placed on Benched Pokémon, both players', by effects of the opponent's attacks and Abilities.** Two copies.
+**It prevents damage counters from being placed on Benched Pokémon, both players', by effects of the opponent's attacks and Abilities.** One copy, and two Petrels to find it.
 
 *Phantom Dive*'s six counters, *Chaotic Pain* aimed at your Bench, and *Cursed Blast* on a benched Pokémon all stop. Attack damage still lands. It also replaces their Risky Ruins, Forest of Vitality, or Full Metal Lab.
 
@@ -313,7 +305,7 @@ It is the Stadium against decks that deal damage, which is most of the ladder, a
 
 ### Basic Metal Energy
 
-Eleven, Mega Evolution Energies 008, the same print as Iron Excavation, and the only Energy in the list. *Metal Maker* finds it, it is the [M] in *Metal Slash*, and Energy Recycler, Lana's Aid, Night Stretcher, and Max Rod all bring it back. The first list ran three Ignition and two Mist beside eight of these. The three extra Metal do Ignition's job through *Metal Maker*, and Mist never mattered.
+Eleven, Mega Evolution Energies 008, the same print as Iron Excavation, and the only Energy in the list. *Metal Maker* and Energy Search find it, it is the [M] in *Metal Slash*, and Lana's Aid, Night Stretcher, and Max Rod all bring it back. The first list ran three Ignition and two Mist beside eight of these. The three extra Metal do Ignition's job through *Metal Maker*, and Mist never mattered.
 
 ---
 
@@ -378,7 +370,7 @@ The card sections explain the cards. This section explains the decisions, and it
 | :--- | :--- |
 | **Run *Metal Maker* before Signal and before Dawn.** | *Metal Maker* puts what it skips on the bottom. Signal's shuffle puts those cards back where you can draw them. |
 | ***Metal Maker* loads the backup Honedge first.** | The Active usually gets the turn's attachment. The backup then comes up already holding two. |
-| **Energy Recycler goes before *Metal Maker*.** | It shuffles the Metal back where the Makers look. After them it feeds nothing until next turn. |
+| **Energy Search goes after *Metal Maker*.** | Search for what the Makers missed. Its shuffle also puts back the cards they sent to the bottom. |
 | **Don't feed Genesect ex.** | *Protect Charge* is an emergency swing. Its Energy does more on a Doublade. |
 | **Retreat is Energy.** | Doublade, Honedge, Metang, and Genesect ex all cost 2, and Aegislash costs 3. Switch costs a card instead, and there are two. |
 
@@ -399,7 +391,7 @@ Decide from the breakpoint table in [The Thesis](#the-thesis), and put the Tool 
 | :--- | :--- |
 | Four swords or more | Keep swinging with Doublade. Every Aegislash stays a sword. |
 | Three swords or fewer, and 230 Knocks Out the target | Evolve the Active Doublade into Aegislash and use *Metal Slash*. It needs [M][C][C][C]: the two on the Doublade, the attachment, and a *Metal Maker* hit. |
-| The hand was just shuffled away | Signal for an Aegislash and a Doublade, or Hilda for an Aegislash and a Metal. Evolve and swing. |
+| The hand was just shuffled away | Signal for an Aegislash and a Doublade, and Energy Search for a Metal if the Makers miss. Evolve and swing. |
 | Aegislash used *Metal Slash* last turn | It can't attack. Switch it out, or let its 150 HP soak a hit that would kill a Doublade. |
 
 *Metal Slash* is 230, which beats three swords (180) and loses to four (240). Evolving also spends the Aegislash out of your hand, so at four swords Doublade is always the better swing.
@@ -418,10 +410,10 @@ Decide from the breakpoint table in [The Thesis](#the-thesis), and put the Tool 
 
 | When | Do this |
 | :--- | :--- |
-| The toss | Choose second. The turn-one Supporter is live three games in four, and in this deck it is swords: Dawn is three, Hilda is one and its Energy. Going first trades that for a swing before they evolve, and turn two can't Dawn and Boss both to cash it in. Their turn-two Knock Out also switches on *Flip the Script* for yours. |
+| The toss | Choose second. The turn-one Supporter is live three games in four, and in this deck it is swords: Dawn is three. It also halves the lone-Basic loss, because Dawn and Petrel can bench a second. Going first trades that for a swing before they evolve, and turn two can't Dawn and Boss both to cash it in. Their turn-two Knock Out also switches on *Flip the Script* for yours. |
 | Setup | Lead a Honedge when you hold two; it evolves in place. Otherwise lead Beldum, which retreats for 1. Genesect ex or Fezandipiti ex leads only when it is the only Basic. Bench at most two Honedge, up to two Beldum, and the Genesect ex. Honedge three and four stay in hand. |
 | First turn, going first | Items only. Poffin takes a Honedge and a Beldum; Poke Pad takes whichever is missing. Attach a Metal to the Active Honedge. |
-| First turn, going second | Dawn takes Genesect ex, a Doublade, and an Aegislash; without Dawn, Hilda takes a Doublade and a Metal. Bench the Genesect and Signal. Attach to the Active Honedge. Nothing evolves on your first turn. |
+| First turn, going second | Dawn takes Genesect ex, a Doublade, and an Aegislash; without Dawn, Petrel takes a Poffin when the Bench is short, or the Stadium. Bench the Genesect and Signal. Attach to the Active Honedge. Nothing evolves on your first turn. |
 | Second turn | Evolve the Active Honedge into Doublade and both Beldum into Metang. *Metal Maker* twice, then Signal, then the Supporter. Count, attach, swing. |
 | Every turn | Count swords first. Use Signal before you attack, since attacking ends the turn. |
 
@@ -469,13 +461,12 @@ Doublade costs [C][C], so every fresh attacker needs two Energy. This is where t
 | :--- | :--- | :--- | :--- |
 | Manual attachment | hand | anything | the turn's attachment |
 | *Metal Maker* | the top four of the deck | any of your Pokémon | nothing; Basic Metal only, about 57% a look |
-| Hilda | deck | hand | the turn's Supporter; a Metal and the sword that needs it |
-| Energy Recycler | discard | deck | an Item; Basic only |
+| Energy Search | deck | hand | an Item, and Petrel finds it |
 | Lana's Aid, Night Stretcher, Max Rod | discard | hand | Basic only |
 
 **Two Metang and the attachment make one Doublade a turn.** With eleven Metal, two looks find at least one four turns in five, and the attachment is the second. The first list covered the fifth turn with Ignition Energy, and the trick came up once in four games; three more Metal do the same job, and *Metal Maker* can find them.
 
-**Late games thin the deck's Metal.** With four Metal left in 35 cards, each look hits 40% of the time. Every Knock Out buries two, so Energy Recycler comes down after the second or third, and before the Makers run.
+**Late games thin the deck's Metal.** With four Metal left in 35 cards, each look hits 40% of the time. Every Knock Out buries two more. Energy Search takes what the deck still holds, and Lana's Aid, Night Stretcher, and Max Rod take Metal from the discard along with the swords.
 
 ---
 
@@ -489,7 +480,7 @@ Doublade costs [C][C], so every fresh attacker needs two Energy. This is where t
 
 **This is the side to choose.** [Opening turns](#opening-turns) says why. **Dawn is the play.** It takes Genesect ex, a Doublade, and an Aegislash. Bench the Genesect, use Signal for two more swords, and attach to the Active Honedge. Bench two Beldum with Poffin. Nothing evolves yet.
 
-**Without a Dawn, Hilda is the play.** It takes a Doublade and the Metal for it, and Genesect ex waits for the draw or the next Dawn.
+**Without a Dawn, Petrel is the play.** It takes a Poffin when the Bench is short, or the Stadium the matchup wants, and Genesect ex waits for the draw or the next Dawn.
 
 ## 3. The first swing
 
@@ -513,11 +504,11 @@ If there is no Honedge on the Bench, the board broke a rule. Promote a Beldum, P
 
 ## 5. After Judge or Unfair Stamp
 
-The hand is gone, so the swords are gone. Two Abilities and one card rebuild it.
+The hand is gone, so the swords are gone. Two Abilities rebuild it.
 
 - **Signal first.** It takes an Aegislash and a Doublade, and it needs no card in hand.
 - **Evolve the Doublade into Aegislash.** If it holds two, the attachment and a *Metal Maker* hit pay *Metal Slash* for 230.
-- **Hilda is the out without Signal.** Aegislash and a Metal in one card.
+- **Energy Search covers a missed *Metal Maker*.** It finds the [M] that *Metal Slash* needs.
 - **Next turn, back to Doublade.** Dawn, Lana's Aid, and Signal refill the hand.
 
 ## 6. The late game
@@ -539,7 +530,7 @@ By the third Knock Out the deck has thinned, Signal is close to empty, and four 
 | Is Metal (Mega Excadrill, Steven's Metagross) | Battle Cage, to replace their Full Metal Lab |
 | Plays Risky Ruins or Forest of Vitality | Either one, played over theirs |
 
-There are two of each, and Petrel finds whichever the game needs.
+There are two Labs and one Cage, and the two Petrels find whichever the game needs.
 
 ---
 
@@ -647,16 +638,16 @@ The list is a hypothesis, and games are the data.
 
 **The second list, 2026-10-26.** Out went three Ignition, two Mist, Sacred Ash, Brock's Scouting, and Psyduck. In came three Basic Metal, a second Switch, a second Full Metal Lab, two Lucky Helmet, and Fezandipiti ex. Four games on Live made the case, two wins and two losses, and both losses were turns with swords in hand and no body in front to swing them.
 
+**The third list, 2026-12-01.** Out went Hilda, Energy Recycler, a Battle Cage, and a Lucky Helmet. In came two Energy Search, a fourth Poffin, and a second Petrel. Each change came from Xero's games on Live: lone-Basic openings going first were ending games in two turns, Energy crises kept stalling the swing, and the Stadium war kept needing a second Petrel. Genesect ex and Metang already do Hilda's job between them, and Recycler never helped, since only the swords hold Energy and the rest sits in the discard beside the swords that fell.
+
 | Symptom | Fix |
 | :--- | :--- |
 | Genesect ex still arrives late | Brock's Scouting back over a Poke Pad |
-| The right Stadium keeps arriving late | the second Team Rocket's Petrel over Hilda |
 | *Metal Maker* keeps missing | a twelfth Basic Metal over a Poke Pad |
 | A fresh Doublade keeps sitting one Energy short | one Ignition Energy back over a Basic Metal |
 | The swords run dry before the last Knock Out | a third Lana's Aid over a Poke Pad |
-| The Bench keeps getting hit | read which. Counters want a third Battle Cage, damage wants a third Lab, and the one you don't need is the slot. |
+| The Bench keeps getting hit | read which. Counters want the second Battle Cage back, damage wants a third Lab, and the one you don't need is the slot. |
 | Mulligans hurt | a fourth Beldum over the second Switch: 11 Basics and a 22% mulligan |
-| Hand disruption keeps winning | a second Hilda over a Poke Pad |
 | Fezandipiti ex keeps being the last two Prizes | Psyduck back in its slot, and the draw goes with it |
 | Doublade keeps dying with no swing | not a card problem; keep a loaded Honedge on the Bench, per [The board](#the-board) |
 
@@ -667,7 +658,6 @@ The list is a hypothesis, and games are the data.
 | Card | Swaps for | Play it when |
 | :--- | :--- | :--- |
 | Precious Trolley | Max Rod | Genesect ex keeps arriving late. It is the turn-one Genesect out, and it benches swords every turn after. |
-| Team Rocket's Petrel, the second | Hilda | the Stadium matters more than the Aegislash rebuild. It was in the first list. |
 | Kieran | a Boss's Orders | the Megas keep surviving on 10. +30 against an Active Pokémon ex stacks with Bangle, so five swords make 360. |
 | Maximum Belt | Max Rod | six swords keep being one short. +50 against an Active ex, but it is discarded with the Doublade wearing it. |
 | Philippe | a Lana's Aid | Energy runs short late. Two Metal from the discard onto one Doublade. |
@@ -678,9 +668,11 @@ The list is a hypothesis, and games are the data.
 | Lillie's Determination | never | it shuffles the swords away |
 | Ultra Ball | never | it discards from a hand that is the deck's damage |
 | Klefki | never | the TCG Live challenge deck runs two. *Memory Lock* does 30, and Klefki isn't a sword. |
-| Salvatore | Hilda | the no-attacker turns keep coming. It evolves a Honedge the turn it lands, from the deck, so the sword in hand stays a sword. It still needs a Switch and two Energy the same turn to swing, and it adds 60 where Dawn adds 180. |
+| Salvatore | a Petrel | the no-attacker turns keep coming. It evolves a Honedge the turn it lands, from the deck, so the sword in hand stays a sword. It still needs a Switch and two Energy the same turn to swing, and it adds 60 where Dawn adds 180. |
 | Brock's Scouting | a Poke Pad | Genesect ex keeps arriving late. It finds two Basics or one Evolution, and it was in the first list. |
 | Ignition Energy | a Basic Metal | a fresh Doublade keeps sitting one Energy short. One card paid a whole attack on an Evolution Pokémon; three were in the first list, and the trick came up once in four games. |
 | Mist Energy | a Basic Metal | *Powerful Hand* or *Chaotic Pain* on the Active keeps deciding games. Two were in the first list and never mattered. |
 | Psyduck | Fezandipiti ex | the two-Prize Bench keeps costing games. *Damp* switches off *Cursed Blast*, which Battle Cage already keeps off the Bench. |
+| Hilda | never now | it finds a sword and a Metal, and Genesect ex and Metang already do that every turn for no card. |
+| Energy Recycler | never now | it shuffles Metal back into the deck, and only the swords hold Energy, two at most. The rest sits in the discard beside the swords that fell, where Lana's Aid, Night Stretcher, and Max Rod reach it. |
 | Sacred Ash | never now | it puts five swords into the deck, where Signal takes two a turn. Lana's Aid, Night Stretcher, and Max Rod put them in the hand, where they swing. |
