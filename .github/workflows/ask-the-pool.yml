@@ -1,0 +1,109 @@
+name: ask the legal pool
+
+# The form on the Actions tab. Ask a question about the Standard-legal cards in
+# plain words, like "basic Metal Pokémon with over 100 HP". Copilot writes a jq
+# filter for it, this runs the filter over the newest legal-cards snapshot, and
+# the answer lands as annotations on the run's summary page.
+#
+# Copilot writes the filter and never the answer, so every card in the answer
+# is one the snapshot holds. The filter is posted beside the answer, so a
+# question Copilot read the wrong way shows in plain sight.
+run-name: ${{ inputs.question }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      question:
+        description: "A question about the legal cards"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  # Copilot CLI signs in with the built-in token, billed to the repo owner's
+  # Copilot seat, so there is no secret to store.
+  copilot-requests: write
+
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+
+      # The runner image ships jq, so the install runs only if that changes.
+      - name: install jq and copilot
+        run: |
+          command -v jq || sudo apt-get install -y jq
+          npm install -g @github/copilot
+
+      # One flat array, with HP as a number, a set code on every card, and every
+      # list present, so a filter can iterate one without guarding for null.
+      # Delta Reign and some promos have no code upstream, and a few prints have
+      # no stage: one that evolves from nothing is Basic, and any other takes
+      # the stage another print of its name carries.
+      - name: flatten the newest snapshot
+        run: |
+          jq '[.cards[] | del(.set.images, .set.legalities, .set.updatedAt)
+            | .code = (.set.ptcgoCode // {me6: "DLR", svp: "PR-SV"}[.set.id] // .set.id)
+            | .hp |= (tonumber? // .)
+            | .[("subtypes", "types", "abilities", "attacks", "weaknesses", "resistances", "rules")] //= []]
+            | def stage: .subtypes[] | select(test("^(Basic|Stage [12])$"));
+              (map({key: .name, value: stage}) | from_entries) as $stage
+            | map(if .supertype == "Pokemon" and ([stage] == [])
+                then .subtypes = [if .evolvesFrom then $stage[.name] // empty else "Basic" end] + .subtypes
+                else . end)' "$(printf '%s\n' legal-cards-*.json | tail -1)" > legal.json
+
+      # The question goes in through env, never ${{ }}, which would paste it
+      # into the script as shell source. Copilot may run jq and write query.jq;
+      # a non-interactive run refuses every other tool. Custom instructions are
+      # off because it would read CLAUDE.md, which is about the site.
+      - name: ask copilot for a filter
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          QUESTION: ${{ inputs.question }}
+        run: |
+          prompt=$(printf '%s\n\nQuestion: %s\n' "$(cat .github/ask-the-pool.md)" "$QUESTION")
+          copilot -p "$prompt" -s --no-ask-user --no-custom-instructions --disable-builtin-mcps \
+            --allow-tool='shell(jq:*)' --allow-tool='write(query.jq)' \
+            --secret-env-vars=GITHUB_TOKEN | tee reply.txt
+
+      # The filter runs with -c first so each value it prints is one line to
+      # count, even a string holding a newline. A message keeps its newlines
+      # as %0A. A title is a property, so it escapes : and , as well. One
+      # message holds 64 KB, so a long answer is cut there and the whole of it
+      # stays in this step's log.
+      - name: run the filter
+        if: ${{ !cancelled() }}
+        run: |
+          note() {
+            jq -rn --arg l "$1" --arg t "$2" --arg m "$3" '"::\($l) title=\($t[:200]
+              | gsub("%"; "%25") | gsub("[\r\n]"; " ") | gsub(":"; "%3A") | gsub(","; "%2C")
+              )::\($m | gsub("%"; "%25") | gsub("\r"; "") | gsub("\n"; "%0A"))"'
+          }
+          if [ ! -s query.jq ]; then
+            reply=$(cat reply.txt 2>/dev/null || true)
+            note error "Copilot wrote no filter" "${reply:-Its step failed. The reason is in the log above.}"
+            exit 1
+          fi
+          what=$(sed -n '1s/^# *//p' query.jq)
+          if ! rows=$(jq -c -f query.jq legal.json 2>&1); then
+            note error "The filter failed" "$rows"
+            note notice "The filter" "$(cat query.jq)"
+            exit 1
+          fi
+          out=$(jq -r 'if type == "string" then gsub("\n"; " ") else tojson end' <<<"$rows")
+          printf '%s\n' "$out"
+          n=$(grep -c . <<<"$rows" || true)
+          [ "$n" -gt 1 ] && what+=" ($n)"
+          [ "$n" -eq 0 ] && out="Nothing in the pool matches."
+          if [ "$(wc -c <<<"$out")" -gt 50000 ]; then
+            out="$(head -c 50000 <<<"$out" | sed '$d')"$'\n'"Cut short at the size limit. Every row is in this step's log."
+          fi
+          note notice "${what:-The answer}" "$out"
+          note notice "The filter" "$(cat query.jq)"
