@@ -28,7 +28,7 @@ decks.toml + the deck .md files --build.py--> the site
 
 - **`cards.csv` is our cards; this is what exists.** Roughly 300 cards against roughly 3,000. Any question shaped like "what is legal that does X" has to be answered from here. Our cards are the wrong pool to search, and the answer is not reliably in anyone's memory.
 - **The legal marks are H, I, and J**, as of the 2026 rotation. `LEGAL_MARKS` in the script is the one line to change when that moves.
-- **The filename carries the fetch time because the answer expires.** Keep the old snapshots rather than replacing them; diffing two shows what a rotation took away.
+- **The filename carries the fetch time because the answer expires.** Only the newest one stays in the tree. Git history keeps the old ones, and diffing two shows what a rotation took away.
 - **It carries card text and the stats the calculator needs.** Every card keeps its `rules`, `abilities`, and `attacks`, so grepping card text is the intended use, plus `weaknesses`, `resistances`, and `evolvesFrom` since 2026-10-01. Snapshots older than that lack those three. Prices and image urls are stripped, and so is `convertedRetreatCost`, so "what is its Retreat Cost" still needs a live API pull. `FIELDS` in the script is where to widen it.
 - **Upstream has typos.** 30th Celebration's Murkrow lists a Fighting Resistance of "×2". `build_calc.py` reports a value it can't read and leaves it off.
 - The upstream API returns bare 502s in bursts and spells the supertype one way in the query and another in the response. The script already handles both, so reach for it instead of hitting the API by hand.
