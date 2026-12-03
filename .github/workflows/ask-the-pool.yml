@@ -3,10 +3,11 @@ name: ask the legal pool
 # The form on the Actions tab. Ask a question about the Standard-legal cards in
 # plain words, like "basic Metal Pokémon with over 100 HP". Copilot writes a jq
 # filter for it, this runs the filter over the newest legal-cards snapshot, and
-# the answer lands as annotations on the run's summary page.
+# the answer lands on the run's summary page: a headline annotation, then a
+# table with every card linked to Limitless, TCGplayer, and Bulbapedia.
 #
 # Copilot writes the filter and never the answer, so every card in the answer
-# is one the snapshot holds. The filter is posted beside the answer, so a
+# is one the snapshot holds. The filter is posted under the answer, so a
 # question Copilot read the wrong way shows in plain sight.
 run-name: ${{ inputs.question }}
 
@@ -44,13 +45,14 @@ jobs:
 
       # One flat array, with HP as a number, a set code on every card, and every
       # list present, so a filter can iterate one without guarding for null.
-      # Delta Reign and some promos have no code upstream, and a few prints have
-      # no stage: one that evolves from nothing is Basic, and any other takes
-      # the stage another print of its name carries.
+      # The codes are Limitless's, so its card pages link by code and number.
+      # Delta Reign has no code upstream, promos carry PR-SV or none, and a few
+      # prints have no stage: one that evolves from nothing is Basic, and any
+      # other takes the stage another print of its name carries.
       - name: flatten the newest snapshot
         run: |
           jq '[.cards[] | del(.set.images, .set.legalities, .set.updatedAt)
-            | .code = (.set.ptcgoCode // {me6: "DLR", svp: "PR-SV"}[.set.id] // .set.id)
+            | .code = ({me6: "DLR", svp: "SVP"}[.set.id] // .set.ptcgoCode // .set.id)
             | .hp |= (tonumber? // .)
             | .[("subtypes", "types", "abilities", "attacks", "weaknesses", "resistances", "rules")] //= []]
             | def stage: .subtypes[] | select(test("^(Basic|Stage [12])$"));
@@ -73,11 +75,11 @@ jobs:
             --allow-tool='shell(jq:*)' --allow-tool='write(query.jq)' \
             --secret-env-vars=GITHUB_TOKEN | tee reply.txt
 
-      # The filter runs with -c first so each value it prints is one line to
-      # count, even a string holding a newline. A message keeps its newlines
-      # as %0A. A title is a property, so it escapes : and , as well. One
-      # message holds 64 KB, so a long answer is cut there and the whole of it
-      # stays in this step's log.
+      # The filter runs with -c so each value it prints is one line to count,
+      # even a string holding a newline. An annotation is plain text, so the
+      # table goes to the job summary, and the annotation carries the title,
+      # or the whole answer when it is a line or two of text. Its message keeps
+      # newlines as %0A; its title is a property, so it escapes : and , too.
       - name: run the filter
         if: ${{ !cancelled() }}
         run: |
@@ -92,18 +94,18 @@ jobs:
             exit 1
           fi
           what=$(sed -n '1s/^# *//p' query.jq)
+          what=${what:-The answer}
           if ! rows=$(jq -c -f query.jq legal.json 2>&1); then
             note error "The filter failed" "$rows"
             note notice "The filter" "$(cat query.jq)"
             exit 1
           fi
-          out=$(jq -r 'if type == "string" then gsub("\n"; " ") else tojson end' <<<"$rows")
-          printf '%s\n' "$out"
+          printf '%s\n' "$rows"
           n=$(grep -c . <<<"$rows" || true)
           [ "$n" -gt 1 ] && what+=" ($n)"
-          [ "$n" -eq 0 ] && out="Nothing in the pool matches."
-          if [ "$(wc -c <<<"$out")" -gt 50000 ]; then
-            out="$(head -c 50000 <<<"$out" | sed '$d')"$'\n'"Cut short at the size limit. Every row is in this step's log."
-          fi
-          note notice "${what:-The answer}" "$out"
-          note notice "The filter" "$(cat query.jq)"
+          jq -rn --slurpfile pool legal.json --arg title "$what" --rawfile filter query.jq \
+            -f .github/ask-the-pool.jq <<<"$rows" >> "$GITHUB_STEP_SUMMARY"
+          if [ "$n" -eq 0 ]; then msg="Nothing in the pool matches."
+          elif grep -q '^{' <<<"$rows" || [ "$n" -gt 5 ]; then msg="The answer is in the summary below."
+          else msg=$(jq -r 'if type == "string" then . else tojson end' <<<"$rows"); fi
+          note notice "$what" "$msg"

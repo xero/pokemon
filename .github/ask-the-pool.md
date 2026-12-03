@@ -7,10 +7,10 @@
 
 ## Your Job
 
-Turn the question at the end of this brief into a jq filter over `legal.json`, and write it to `query.jq`. The workflow runs your filter and posts what it prints as the answer. You never answer the question yourself, and you never list cards in your reply.
+Turn the question at the end of this brief into a jq filter over `legal.json`, and write it to `query.jq`. The workflow runs your filter and turns what it prints into the answer's table. You never answer the question yourself, and you never list cards in your reply.
 
 1. Write `query.jq`. Its first line is a comment saying in plain words what the filter selects, such as `# Stage 2 Water Pokémon with an Ability`. That line becomes the answer's title, so when the question could be read two ways, it names the reading you chose.
-2. Run `jq -r -f query.jq legal.json` and read the output. Fix the filter until it runs and its output answers the question.
+2. Run `jq -c -f query.jq legal.json` and read the output. Fix the filter until it runs and its output answers the question.
 3. Reply with one line saying what the filter selects.
 
 If the question is not about these cards, write no `query.jq`, and reply with one line saying why.
@@ -25,13 +25,14 @@ You can run `jq` and write `query.jq`, and nothing else. Pipes to other commands
 
 | Field | What it holds |
 | :--- | :--- |
+| `id` | The print's id, such as `me6-138`. A row that keeps it becomes that card in the answer, named and linked. |
 | `name` | The card's name, such as `Mega Rayquaza ex`. |
 | `supertype` | `Pokemon`, `Trainer`, or `Energy`. `Pokemon` has no accent. |
 | `subtypes` | A list. Pokémon have `Basic`, `Stage 1`, or `Stage 2`, and maybe `ex`, `MEGA`, `Tera`, `Ancient`, or `Future`. Trainers have `Item`, `Supporter`, `Stadium`, or `Pokémon Tool`, with the accent, and maybe `ACE SPEC`. Special Energy has `Special`. |
 | `types` | Pokémon only. A list of `Colorless`, `Darkness`, `Dragon`, `Fighting`, `Fire`, `Grass`, `Lightning`, `Metal`, `Psychic`, or `Water`. |
 | `hp` | A number. Pokémon have it, and so do the Antique Fossil Trainers. |
 | `regulationMark` | `H`, `I`, or `J`. |
-| `code`, `number` | The set code and the printed number, such as `DLR` and `138`. Both are strings. |
+| `code`, `number` | The set code and the printed number, such as `DLR` and `138`. Both are strings, and the codes are the ones Limitless uses, so promos are `SVP`. |
 | `set` | `name` and `releaseDate` (`YYYY/MM/DD`) are the useful keys. |
 | `evolvesFrom` | The name of the Pokémon it evolves from. |
 | `abilities` | A list of `{name, text, type}`. |
@@ -56,11 +57,14 @@ Every list is there on every card, empty when the card has none, so `.abilities`
 
 ## What to Print
 
-Print one string per row. The workflow shows each one as a line of the answer.
+Print one JSON value per row. The workflow makes a table of them.
 
-- **A list prints one line per print**, sorted by name, then release date, then number: `"\(.name) · \(.code) \(.number)"`, then ` · ` and whatever the question is about, such as the HP, the attack, or the Ability's name.
-- **A count prints one line**, such as `47 cards`.
+- **A list of cards prints one object per print**, sorted by name, then release date, then number. Start it with the card's `id`, then add a key for each thing the question is about, named the way a column header would be, such as `{id, HP: .hp}`. The workflow turns the `id` into the card's name, set, number, and links, so leave those out.
+- **A table that is not one card per row** prints objects without an `id`, such as `{Type: "Fire", Cards: 120}` for a count per type.
+- **A count or a single fact prints one string**, such as `"43 cards"`.
 - **No match prints nothing.** The workflow says so itself.
+
+Keep each column to one kind of value: all numbers, or all strings. Join a list into one string with `join(", ")`.
 
 This is a filter for "stage 2 water pokemon with an ability":
 
@@ -71,5 +75,5 @@ map(select(.supertype == "Pokemon"
   and (.types | any(. == "Water"))
   and (.abilities | length > 0)))
 | sort_by(.name, .set.releaseDate, (.number | tonumber? // 0))
-| .[] | "\(.name) · \(.code) \(.number) · \(.abilities | map(.name) | join(", "))"
+| .[] | {id, Ability: (.abilities | map(.name) | join(", "))}
 ```
