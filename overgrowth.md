@@ -125,7 +125,7 @@ This is the most baller version of the deck, identical card-for-card to the orig
 
 ***Myriad Leaf Shower* is [G][G][G] for 30, plus 30 for each Energy attached to both Active Pokémon.** Theirs count too. With [Meganium](#meganium) in play, each Grass card counts as two, so every card on this Ogerpon adds 60. It still pays [G][G][G] from its own cards, which is three, or two with Meganium. [The Thesis](#the-thesis) has what it one-shots.
 
-**Count the Energy, then look it up.** Count every Energy on both Active Pokémon. With Meganium in play, count each of your Grass cards twice. Theirs count once each, unless one card provides two, like Neo Upper Energy on a Stage 2.
+**Count the Energy, then look it up.** Count every Energy on both Active Pokémon. With Meganium in play, count each of your Grass cards twice, unless their Legendary Pyroduct has switched it off. Theirs count once each, unless one card provides two, like Neo Upper Energy on a Stage 2, or a Grass deck's Basic Grass under its own Meganium.
 
 | Energy count | Damage | Into Grass Weakness |
 | :--- | ---: | ---: |
@@ -172,6 +172,8 @@ Three copies against two Meganium, so a prized Chikorita never stops the engine.
 ***Wild Growth* makes each Basic Grass Energy attached to all of your Pokémon provide [G][G].** It doesn't stack, so a second Meganium in play adds nothing but insurance. Every cost in the deck halves in cards. *Myriad Leaf Shower* costs two cards instead of three, *Jungle Dump* two instead of four, and Venusaur's Retreat 4 is two cards.
 
 The damage doubles too. *Myriad Leaf Shower* counts Energy, not cards, and [the rulings compendium](https://compendium.pokegym.net/category/3-attacks/myriad-leaf-shower/) confirms that three Grass under Wild Growth add 180, not 90.
+
+**Legendary Pyroduct switches it off.** The Mega Rayquaza deck's Stadium says Evolution Pokémon in play have no Abilities, so Wild Growth and Venusaur's *Solar Transfer* both stop while it is up. A Forest of Vitality played over it turns them back on. See [game plan 7](#7-mega-rayquaza-ex).
 
 *Solar Beam* is 140 for [G][G][C][C], which is two cards. Meganium is not a Pokémon ex, so it can hit Crustle, and two Solar Beams kill one. See [game plan 6](#6-crustle).
 
@@ -290,6 +292,8 @@ A hurt Ogerpon moved to the Bench heals 80 and then takes no damage while it sit
 From your second turn, a Chikorita played this turn can become Bayleef and then Meganium in the same turn. The same goes for Bulbasaur to Venusaur. Rare Candy can't do that, because it still can't touch a Basic that came into play this turn.
 
 **It helps both players.** A Crustle deck's Dwebble evolves the turn it lands too. Their own Stadium knocks it off, and Petrel or Celebi finds you another.
+
+**It is the answer to Legendary Pyroduct.** Played over theirs, it turns Wild Growth and *Solar Transfer* back on for your turn. Against Mega Rayquaza ex that makes every Forest a swing turn; see [game plan 7](#7-mega-rayquaza-ex).
 
 ---
 
@@ -469,6 +473,41 @@ The Bench holds five, and a working board fills it with Meganium, Venusaur, two 
 3. **Meganium gets both swings.** It lives through one *Superb Scissors* at 120, even with a Spiky Energy's 2 counters from the first swing. Spiky fires again on the knockout, which finishes a Meganium that took the Scissors in between, so keep a Bayleef on the Bench and Hilda in hand for the next one.
 4. **The Cape changes the Kangaskhan hit.** *Rapid-Fire Combo* is 200 plus 50 per heads. A bare Ogerpon lives only when the first flip is tails, and one in the Cape lives through two heads.
 
+## 7. Mega Rayquaza ex
+
+**Their Legendary Pyroduct says Evolution Pokémon in play have no Abilities, which switches off Wild Growth and *Solar Transfer* both.** Teal Mask Ogerpon ex is a Basic, so *Teal Dance* still works. Under Pyroduct each Grass counts once and nothing moves, so the game is decided on the turns you swing with a Forest of Vitality in play. They run four Pyroduct.
+
+***Storm Emerald* is 50 for every Fire and Lightning Energy on their board, Bench included.** *Golden Flame* puts two Fire a turn on a benched Ethan's Ho-Oh ex, and the attachment, Crispin, and *Ruler's Roar* can each add one more. Every Pokémon they play is a Pokémon ex, and Mega Rayquaza ex and Mega Kangaskhan ex are 3 Prizes each.
+
+1. **A Forest is a swing turn.** Played over their Pyroduct, it turns Meganium and Venusaur back on for your turn. Play it on the turn it makes a Knock Out, not the turn you draw it. Petrel finds one, and Celebi's *Traverse Time* can take two Forests and a Meganium.
+2. **Evolve the slow way.** Chikorita, Bayleef, and Meganium on three turns needs no Forest. Meganium does nothing under Pyroduct, but it is already in play when the Forest lands.
+3. **Their Ho-Oh is the bank, and the target.** Boss's Orders brings it up. Every Energy on it adds 30 to *Myriad Leaf Shower*, so one holding four dies to three cards even under Pyroduct. Every Fire it takes to the discard pile is 50 off their next *Storm Emerald*.
+4. **A Rayquaza holding three takes three cards under Forest, and six under Pyroduct.** So does a Kangaskhan holding three. Two of them win the game.
+5. **Venusaur comes down last.** Under Pyroduct it sits on the Bench as 380 HP with no Ability, and its 3 Prizes are half their game. Bench it on a Forest turn, when its *Solar Transfer*s make that turn's Knock Out.
+6. **Iron Thorns ex in their Active Spot stops *Teal Dance* and *Solar Transfer***, since both belong to Pokémon ex. Wild Growth still works. Its *Initialization* also switches off their Latias ex's free retreat, so it stays in front until they play a Switch. Two cards kill it under Forest, and four under Pyroduct.
+7. **Hero's Cape buys a turn at most.** *Storm Emerald* at seven Energy kills an Ogerpon in the Cape, and their Blowtorch can discard it.
+
+| Their Active | Cards on Ogerpon, Forest in play | Under Pyroduct |
+| :--- | ---: | ---: |
+| Mega Rayquaza ex holding 3 | 3 | 6 |
+| Mega Kangaskhan ex holding 3 | 3 | 6 |
+| Ethan's Ho-Oh ex holding 4 | 2 | 3 |
+| Ethan's Ho-Oh ex holding 2 | 3 | 5 |
+| Iron Thorns ex holding 3 | 2 | 4 |
+| Talonflame ex holding 2 | 4 | 7 |
+| Latias ex, bare | 3 | 6 |
+
+The Forest column counts Meganium, and Venusaur can move those cards in from the Bench. Under Pyroduct every card has to be on the Ogerpon that attacks. None of their Pokémon is weak to Grass.
+
+| Fire and Lightning on their board | *Storm Emerald* | Knocks Out |
+| ---: | ---: | :--- |
+| 3 | 150 | Chikorita, Bayleef, Bulbasaur, Ivysaur, Celebi |
+| 4 | 200 | Meganium |
+| 5 | 250 | Teal Mask Ogerpon ex |
+| 7 | 350 | Ogerpon ex in Hero's Cape |
+| 8 | 400 | Mega Venusaur ex |
+| 10 | 500 | Venusaur in Hero's Cape |
+
 ---
 
 ## Versus the Card Shop
@@ -506,18 +545,25 @@ The regulars at CardCrate's Wednesday league. Each row is how many Grass Venusau
 
 ## Versus the Ladder
 
-Shares from [the Limitless online ladder](https://play.limitlesstcg.com/decks?game=PTCG&format=standard), 30C Standard, checked September 29, 2026.
+Shares from [the Limitless online ladder](https://play.limitlesstcg.com/decks?game=PTCG&format=standard&rotation=2026&set=DLR), Delta Reign Standard, checked December 3, 2026.
 
 | Deck | Share | The plan |
 | :--- | :--- | :--- |
-| Dragapult | 10.0% | Dragapult ex is 320, and an attacking one holds two Energy, so four cards kill it. *Phantom Dive*'s six Bench counters ignore Tera, so bench the Basics late. An Ogerpon in the Cape survives *Phantom Dive* with up to ten counters already on it. |
-| Slowking | 6.0% | Single-Prize. Two cards kill a Slowking at 120. Don't stack more than the knockout needs, and don't feed it Venusaur's 3 Prizes. |
-| N's Zoroark | 6.0% | 280 HP and weak to Grass, so two cards kill it, Energy or not. |
-| Alakazam Dudunsparce | 5.8% | Two cards kill Alakazam at 140. *Powerful Hand* places 2 counters on your Active per card in their hand, so eleven cards kill an Ogerpon ex, and sixteen kill one in the Cape. Kill each Alakazam the turn it lands. |
-| Dragapult Dusknoir | 5.7% | *Cursed Blast* places 13 counters anywhere, which is 130. Meganium's 160 survives one; Chikorita and Bayleef don't. |
-| Mega Excadrill | 4.6% | The best matchup. Venusaur's 380 survives *Maximum Drilling*'s 330. An Excadrill that swung for 330 holds five Energy but resists Grass, so four cards kill it, even under Full Metal Lab. Their own Hero's Cape makes it 440, which takes five, or six under the Lab. |
-| Dragapult Blaziken | 2.6% | The bad matchup. Blaziken ex's *Smolder-sault* is 200, doubled to 400 by Fire Weakness, and it one-shots everything here except a Venusaur in Hero's Cape, at 480. Four cards kill a Blaziken ex holding its two Energy. |
+| Dragapult | 9.3% | Dragapult ex is 320, and an attacking one holds two Energy, so four cards kill it. *Phantom Dive*'s six Bench counters ignore Tera, so bench the Basics late. An Ogerpon in the Cape survives *Phantom Dive* with up to ten counters already on it. |
+| Mega Rayquaza | 7.7% | The hard matchup now. Their Legendary Pyroduct switches off Meganium and Venusaur, and *Storm Emerald* is 50 for every Fire and Lightning they have in play. Save each Forest for a Knock Out, and Boss the Ho-Oh holding their Energy. See [game plan 7](#7-mega-rayquaza-ex). |
+| Basic Box | 5.4% | Nearly every Pokémon is a Basic ex, so three Knock Outs usually win. Mega Kangaskhan ex holding three takes three cards. Their Area Zero Underdepths gives you eight Bench spots too while an Ogerpon ex is in play, and a Forest played over it sends both Benches back to five, theirs first. |
+| Slowking | 4.7% | Single-Prize. Two cards kill a Slowking at 120. Don't stack more than the knockout needs, and don't feed it Venusaur's 3 Prizes. |
+| N's Zoroark | 4.4% | 280 HP and weak to Grass, so two cards kill it, Energy or not. |
+| Ogerpon Meganium Hydrapple | 4.2% | The Grass mirror, with no Weakness either way. Their Grass count in your number too, twice while their Meganium is in play, so a Hydrapple ex (330) holding two takes three cards, and their Ogerpon holding one takes two. Their Meganium is the Boss's Orders target, for the same reason yours is. |
+| Alakazam Dudunsparce | 3.7% | Two cards kill Alakazam at 140. *Powerful Hand* places 2 counters on your Active per card in their hand, so eleven cards kill an Ogerpon ex, and sixteen kill one in the Cape. Kill each Alakazam the turn it lands. |
+| Talonflame Dusknoir | 3.6% | Mega Kangaskhan ex and Talonflame ex attack, and Dusknoir's *Cursed Blast* places 13 counters anywhere. Kangaskhan holding three takes three cards, and Talonflame ex (280) holding two takes four. *Cursed Blast* leaves Meganium on 30 and kills Chikorita and Bayleef. Their two Jamming Tower switch off Hero's Cape, and a Forest knocks the Tower out. |
+| Mega Excadrill | 3.3% | The best matchup. Venusaur's 380 survives *Maximum Drilling*'s 330. An Excadrill that swung for 330 holds five Energy but resists Grass, so four cards kill it, even under Full Metal Lab. Their own Hero's Cape makes it 440, which takes five, or six under the Lab. |
+| Dhelmise | 2.6% | Single-Prize. Two cards kill a Dhelmise (140) holding its one Energy. *Vengeful Anchor* is 170, which an Ogerpon survives and Meganium doesn't. Once six Hide 'n' Sneak Pokémon sit in their discard pile, Sinistcha's *Matcha Spin* places 4 counters on each of your Pokémon, Bench included. |
+| Mega Lucario | 2.6% | Mega Lucario ex is 340. Holding two Energy it takes five cards, and holding three, four. *Mega Brave* is 270, or 300 with Premium Power Pro, and an Ogerpon in the Cape lives through both. Their Gravity Mountain takes 30 HP off Meganium and Venusaur. |
 | Crustle | 2.5% | *Mysterious Rock Inn* stops all damage from Pokémon ex, so neither Ogerpon nor Venusaur touches it. Meganium's *Solar Beam* does; see [game plan 6](#6-crustle). |
+| Rocket's Honchkrow | 2.0% | Single-Prize. Two cards kill Honchkrow (130). *Rocket Feathers* is 60 for each Team Rocket Supporter they discard, so four kill an Ogerpon and six kill one in the Cape. |
+| Dragapult Blaziken | 1.6% | The bad matchup. Blaziken ex's *Smolder-sault* is 200, doubled to 400 by Fire Weakness, and it one-shots everything here except a Venusaur in Hero's Cape, at 480. Four cards kill a Blaziken ex holding its two Energy. |
+| Dragapult Dusknoir | 1.5% | *Cursed Blast* places 13 counters anywhere, which is 130. Meganium's 160 survives one; Chikorita and Bayleef don't. |
 
 ---
 
